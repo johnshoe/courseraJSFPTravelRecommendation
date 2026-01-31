@@ -2,15 +2,144 @@
 <html>
   <head>
     <title>Traveller</title>
-    <style type="text/css" href="travel_recommendation.css"/>
+    <link rel="stylesheet" href="travel_recommendation.css" />
   </head>
   <body>
-    <nav>
-      <a href="#">Home</a>
-      <a href="#"/>About us</a>
-      <a href="#"/>Contact us</a>
+    <nav class="top-navigation-bar">
+      <img src="./logo.png" alt="logo" class="logo" />
+      <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#about">About us</a>
+        <a href="#contact">Contact us</a>
+      </div>
+      <div class="searchbar">
+        <div class="search-input-wrapper">
+          <input id="search-input" type="search" placeholder="Search..." />
+          <span class="search-icon">&#128269;</span>
+        </div>
+        <button type="submit" onclick="searchData()">Search</button>
+        <button type="submit" onclick="clearData()">Clear</button>
+      </div>
     </nav>
-    <section></section>
-    <script type="text/javascript" src="travel_recommendation.js"/>
+    <section class="main">
+      <div class="social_medias">
+        <a href="#"><img src="./images/twitter.png" alt="Twitter" /></a>
+        <a href="#"><img src="./images/facebook.png" alt="Facebook" /></a>
+        <a href="#"><img src="./images/instagram.png" alt="Instagram" /></a>
+        <a href="#"><img src="./images/youtube.png" alt="YouTube" /></a>
+      </div>
+      <div id="content" class="content">
+        <div id="home" class="page">
+          <div class="page-content home-page-with-data">
+            <div class="home-page-info">
+              <h1 class="page-title">Explore dream destination</h1>
+              <h2 class="page-subtitle">Hello Traveller!</h2>
+              <p class="page-description">
+                This site help to search a cool destination for you. Explore a
+                curated selection of hidden gems and world-famous landmarks
+                tailored to your unique travel style. Whether you're seeking a
+                peaceful mountain retreat or a vibrant city escape, we help you
+                find the perfect match.
+              </p>
+              <div class="page-button-area">
+                <button type="button">Book now</button>
+              </div>
+            </div>
+            <div id="home-page-data" class="home-page-data"></div>
+          </div>
+        </div>
+        <div id="about" class="page">
+          <div class="page-content">
+            <h1 class="page-title">About us</h1>
+            <h2 class="page-subtitle">About Our Company</h2>
+            <p class="page-description">
+              At Traveller, we believe that the world is a book and those who do
+              not travel read only one page. Founded by a group of passionate
+              explorers, our company is dedicated to bridging the gap between
+              dream destinations and reality. We specialize in curating unique,
+              off-the-beaten-path experiences that go beyond standard tourist
+              maps. Our mission is to provide personalized travel inspiration
+              that respects local cultures while fulfilling your deepest
+              wanderlust. With Traveller, you aren't just booking a trip; you
+              are embarking on a journey designed to change the way you see the
+              world.
+            </p>
+            <div class="page-team">
+              <h3 class="team-title">Our Team</h3>
+              <div class="team-cards">
+                <div class="team-card">
+                  <div class="team-avatar">👤</div>
+                  <h4 class="team-name">John Doe</h4>
+                  <p class="team-description">
+                    John is responsible for strategic planning and company
+                    vision.
+                  </p>
+                  <span class="team-role">CEO</span>
+                </div>
+                <div class="team-card">
+                  <div class="team-avatar">👤</div>
+                  <h4 class="team-name">Jane Smith</h4>
+                  <p class="team-description">
+                    Jane manages all travel packages and destination
+                    partnerships.
+                  </p>
+                  <span class="team-role">Travel Director</span>
+                </div>
+                <div class="team-card">
+                  <div class="team-avatar">👤</div>
+                  <h4 class="team-name">Mike Johnson</h4>
+                  <p class="team-description">
+                    Mike handles customer relations and support services.
+                  </p>
+                  <span class="team-role">Support Lead</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div id="contact" class="page">
+          <div class="page-content">
+            <h1 class="page-title">Contact us</h1>
+            <h2 class="page-subtitle">Get in touch</h2>
+            <div class="contact-form-wrapper">
+              <form class="contact-form">
+                <div class="form-group">
+                  <label for="name">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Your name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Your email"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="message">Message</label>
+                  <textarea
+                    id="message"
+                    name="message"
+                    placeholder="Your message"
+                    rows="5"
+                    required
+                  ></textarea>
+                </div>
+                <button type="submit">Send Message</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <script type="text/javascript" src="./travel_recommendation.js"></script>
   </body>
 </html>

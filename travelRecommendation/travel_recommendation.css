@@ -1,0 +1,388 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+h1 {
+  text-transform: uppercase;
+  font-size: 38px;
+  width: 280px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+p {
+  color: white;
+  padding: 1rem;
+}
+
+.top-navigation-bar {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #6b9e54;
+  padding: 0 20px;
+  width: 100%;
+}
+
+.logo {
+  height: 80px;
+}
+
+.nav-links {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+}
+
+.top-navigation-bar a {
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+
+.top-navigation-bar a:hover {
+  text-decoration: underline;
+  color: black;
+}
+
+.top-navigation-bar .searchbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.searchbar input {
+  padding: 8px 32px 8px 12px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.search-icon {
+  position: absolute;
+  right: 8px;
+  font-size: 14px;
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+button {
+  padding: 8px 16px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.searchbar button:first-of-type {
+  background-color: #4a7c3a;
+  color: white;
+}
+
+.searchbar button:first-of-type:hover {
+  background-color: #3d6830;
+}
+
+.searchbar button:last-of-type {
+  background-color: #ddd;
+  color: #333;
+}
+
+.searchbar button:last-of-type:hover {
+  background-color: #ccc;
+}
+
+section.main {
+  display: flex;
+  background-image: url("./images/stock_plaen.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: calc(100vh - 80px);
+}
+
+.content {
+  width: 100%;
+  padding: 1rem;
+}
+
+.page {
+  display: none;
+}
+
+.page .page-title {
+  color: white;
+  padding: 1rem;
+}
+
+.page .page-subtitle {
+  color: white;
+  padding: 1rem;
+}
+.page .page-description {
+  color: white;
+  width: 50%;
+  padding: 1rem;
+}
+
+.page .page-button-area {
+  padding: 1rem;
+}
+
+.page .page-team {
+  padding: 1rem;
+}
+
+.page .page-content.home-page-with-data {
+  display: flex;
+}
+
+.team-title {
+  color: white;
+  font-size: 24px;
+  margin-bottom: 1rem;
+}
+
+.team-cards {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.team-card {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.team-avatar {
+  width: 60px;
+  height: 60px;
+  background: #6b9e54;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.team-name {
+  color: white;
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.team-card .team-description {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  padding: 0;
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.team-role {
+  background: #4a7c3a;
+  color: white;
+  padding: 8px 24px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.page:target {
+  display: block;
+}
+
+/* Show home by default when no page is targeted */
+#content:not(:has(.page:target)) #home {
+  display: block;
+}
+
+.social_medias {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  gap: 10px;
+  padding: 5px;
+  margin-left: 10px;
+  margin-right: 20px;
+  background-color: rgb(229, 219, 219);
+  border-radius: 8px;
+}
+
+.social_medias::after {
+  content: "";
+  position: absolute;
+  right: -15px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 220px;
+  width: 2px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+.social_medias img {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.social_medias img:hover {
+  transform: scale(1.2);
+}
+
+.contact-form-wrapper {
+  margin-top: 1rem;
+}
+
+.contact-form {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 24px;
+  max-width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  color: white;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 10px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid #6b9e54;
+}
+
+.contact-form button {
+  background-color: #4a7c3a;
+  color: white;
+  padding: 12px 24px;
+  margin-top: 8px;
+}
+
+.contact-form button:hover {
+  background-color: #3d6830;
+}
+
+.home-page-data {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 1rem;
+  max-height: calc(100vh - 150px);
+  overflow-y: auto;
+}
+
+.result-card {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  overflow: hidden;
+  width: 280px;
+  display: flex;
+  flex-direction: column;
+}
+
+.result-card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+.result-info {
+  padding: 16px;
+}
+
+.result-info h3 {
+  color: white;
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.result-info p {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 13px;
+  padding: 0;
+  margin-bottom: 12px;
+}
+
+.result-info button {
+  background-color: #4a7c3a;
+  color: white;
+}
+
+.result-info button:hover {
+  background-color: #3d6830;
+}
+
+.no-results-card {
+  background: rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 32px;
+  text-align: center;
+  min-width: 300px;
+}
+
+.no-results-icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.no-results-card h3 {
+  color: white;
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.no-results-card p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 14px;
+  padding: 0;
+}
